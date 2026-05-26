@@ -1,37 +1,31 @@
 
 <p align="center">
   
-  ![](https://64.media.tumblr.com/6300707d175024d55f43a0c83e72e1e9/3b60a9a8c78f3128-cd/s1280x1920/88bddf7f6fd5b5a980614f219cd69db7ae44f438.pnj)
-</p>
-<p align="center">
-  
-  ![](https://64.media.tumblr.com/b89ab33f0184fc4adaedfa86f7204b10/3b60a9a8c78f3128-b7/s1280x1920/d31ecefc9d721e744b0c85b7c7896ebe4348f4ec.pnj)
+  ![](https://files.catbox.moe/l39upd.png)
 </p>
 
-$${\color{#b6a56b}✦ \space \color{#a76419}tiger \space \color{#8d0100}baby─}$$   
 
-$${\color{#a76419}WHIP \space \color{#8d0100}me \space \color{#510028}BABY! \space \color{#b6a56b}⊹ ࣪}$$
+$${\color{#fff5b7}✦ \space \color{#ffae93}lessen \space \color{#ffa2d1}my \space \color{#50578f}sorrow}$$   
+
+$${\color{#ffae93}i'll \space \color{#ffa2d1}soon \space \color{#50578f}drown \space \color{#fff5b7}⊹ ࣪}$$
 
 
 <p align="center">
   
-  ![](https://files.catbox.moe/y2e4te.jpg)
+  ![](https://files.catbox.moe/x8s5cu.jpg)
 </p>
 
-$${\color{#b6a56b}hiii!! \space \color{#a76419}we're \space \color{#a76419}a \space \color{#a76419}system!! \space \color{#8d0100}C:}$$ 
- $${\color{#b6a56b}‿‿‿‿}$$ 
-$${\color{#b6a56b}we \space \color{#a76419}usually \space \color{#a76419}sit \space \color{#a76419}with \space \color{#8d0100}friends \space \color{#8d0100}but \space \color{#8d0100}feel \space \color{#8d0100}to \space \color{#510028}sit \space \color{#510028}with \space \color{#510028}us!}$$ 
-
-<p align="center">
-  
-  <img src="https://files.catbox.moe/rvx5j9.png" width="600" height="600"/>
-</p>
+$${\color{#fff5b7}hiii!! \space \color{#ffae93}we're \space \color{#ffae93}a \space \color{#ffae93}system!! \space \color{#ffa2d1}C:}$$ 
+ $${\color{#fff5b7}‿‿‿‿}$$ 
+$${\color{#fff5b7}we \space \color{#fff5b7}usually \space \color{#ffae93}sit \space \color{#ffae93}with \space \color{#ffa2d1}friends \space \color{#ffa2d1}but \space \color{#ffa2d1}feel \space \color{#ffa2d1}to \space \color{#50578f}sit \space \color{#50578f}with \space \color{#50578f}us!}$$ 
 
 <p align="center">
   
-  ![](https://64.media.tumblr.com/b89ab33f0184fc4adaedfa86f7204b10/3b60a9a8c78f3128-b7/s1280x1920/d31ecefc9d721e744b0c85b7c7896ebe4348f4ec.pnj)
+  <img src="https://files.catbox.moe/ncxdro.png" width="600" height="600"/>
 </p>
+
 <p align="center">
   
-  ![](https://64.media.tumblr.com/6300707d175024d55f43a0c83e72e1e9/3b60a9a8c78f3128-cd/s1280x1920/88bddf7f6fd5b5a980614f219cd69db7ae44f438.pnj)
+  ![](https://files.catbox.moe/l39upd.png)
 </p>
+
