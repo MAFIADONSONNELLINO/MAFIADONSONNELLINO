@@ -1,31 +1,31 @@
 
 <p align="center">
   
-  ![](https://files.catbox.moe/l39upd.png)
+  ![](https://files.catbox.moe/9mnxrf.png)
 </p>
 
 
-$${\color{#fff5b7}✦ \space \color{#ffae93}lessen \space \color{#ffa2d1}my \space \color{#50578f}sorrow}$$   
+$${\color{#8c6112}✦ \space \color{#431f08}Bite, \space \color{#280c07}bite, \space \color{#140808}bite}$$   
 
-$${\color{#ffae93}i'll \space \color{#ffa2d1}soon \space \color{#50578f}drown \space \color{#fff5b7}⊹ ࣪}$$
+$${\color{#431f08}Hip, \space \color{#280c07}hip, \space \color{#140808}hip \space \color{#8c6112}⊹ ࣪}$$
 
 
 <p align="center">
   
-  ![](https://files.catbox.moe/x8s5cu.jpg)
+  ![](https://files.catbox.moe/8ip4jg.png)
 </p>
 
-$${\color{#fff5b7}hiii!! \space \color{#ffae93}we're \space \color{#ffae93}a \space \color{#ffae93}system!! \space \color{#ffa2d1}C:}$$ 
- $${\color{#fff5b7}‿‿‿‿}$$ 
-$${\color{#fff5b7}we \space \color{#fff5b7}usually \space \color{#ffae93}sit \space \color{#ffae93}with \space \color{#ffa2d1}friends \space \color{#ffa2d1}but \space \color{#ffa2d1}feel \space \color{#ffa2d1}to \space \color{#50578f}sit \space \color{#50578f}with \space \color{#50578f}us!}$$ 
+$${\color{#8c6112}Hello. \space \color{#431f08}We're \space \color{#431f08}a \space \color{#431f08}system. \space \color{#280c07}:) }$$ 
+ $${\color{#8c6112}‿‿‿‿}$$ 
+$${\color{#8c6112}We \space \color{#8c6112}usually \space \color{#431f08}sit \space \color{#431f08}with \space \color{#280c07}friends \space \color{#280c07}but \space \color{#280c07}feel \space \color{#280c07}to \space \color{#140808}sit \space \color{#140808}with \space \color{#140808}us. }$$ 
 
 <p align="center">
   
-  <img src="https://files.catbox.moe/ncxdro.png" width="600" height="600"/>
+  <img src="https://files.catbox.moe/8nk8a5.png" width="600" height="600"/>
 </p>
 
 <p align="center">
   
-  ![](https://files.catbox.moe/l39upd.png)
+  ![](https://files.catbox.moe/9mnxrf.png)
 </p>
 
